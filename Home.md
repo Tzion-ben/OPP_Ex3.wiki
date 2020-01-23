@@ -22,3 +22,5 @@ _This project includes the classes below:_
 2. [Robot class](https://github.com/Tzion-ben/OPP_Ex3/wiki/Robot-class)
 3. [GameServerString class](https://github.com/Tzion-ben/OPP_Ex3/wiki/GameServerString-class)
 
+### Contains a logical class that at this class all the algorithms that used at the GUI game CLASS:
+* [GameLogicaly class](https://github.com/Tzion-ben/OPP_Ex3/wiki/GameLogicaly-class)
