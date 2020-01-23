@@ -9,15 +9,16 @@ All the graph based on the Ariel city in ISRAEL, and at every level of the game,
 
 _This project includes the classes below:_
 ### Data structure classes for the nodes (Vrtices), edges and DGraph and also a Algorithms class ,this class include Graph Theory algorithms: All of that class are from the EX_2 at :
-[https://github.com/Tzion-ben/OPP_Ex2](The Maze of Waze:_v1.0)
+[The Maze of Waze:_v1.0](https://github.com/Tzion-ben/OPP_Ex2)
+
 ### Contains a GUI class to represent all the game :
- [https://github.com/Tzion-ben/OPP_Ex3/wiki/MyGameGUI-class](MyGameGUI class)
+[MyGameGUI class](https://github.com/Tzion-ben/OPP_Ex3/wiki/MyGameGUI-class)
 
 ### Contains a KML_logger class to creatw a KML file :
- [https://github.com/Tzion-ben/OPP_Ex3/wiki/KML-Logger-class](KML_Logger class)
+[KML_Logger class](https://github.com/Tzion-ben/OPP_Ex3/wiki/KML-Logger-class)
 
-### Contains a simple Fruit and Robot class to make the work more easily with the other class that use the robots and fruits :
-[https://github.com/Tzion-ben/OPP_Ex3/wiki/Robot-class](Robot class) 
-[https://github.com/Tzion-ben/OPP_Ex3/wiki/Fruit-class](Fruit class)
-
+### Contains a simple Fruit,  Robot and read the game details classes to make the work more easily with the other class that use the robots and fruits : 
+[Fruit class](https://github.com/Tzion-ben/OPP_Ex3/wiki/Fruit-class)
+[Robot class](https://github.com/Tzion-ben/OPP_Ex3/wiki/Robot-class)
+[GameServerString class](https://github.com/Tzion-ben/OPP_Ex3/wiki/GameServerString-class)
 
