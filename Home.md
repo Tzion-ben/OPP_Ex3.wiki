@@ -9,8 +9,7 @@ All the graph based on the Ariel city in ISRAEL, and at every level of the game,
 
 _This project includes the classes below:_
 ### Data structure classes for the nodes (Vrtices), edges and DGraph and also a Algorithms class ,this class include Graph Theory algorithms: All of that class are from the EX_2 at :
-[https://github.com/Tzion-ben/OPP_Ex2/wiki](The Maze Of Waze:_v1.0)
-
+[https://github.com/Tzion-ben/OPP_Ex2](The Maze of Waze:_v1.0)
 ### Contains a GUI class to represent all the game :
  [https://github.com/Tzion-ben/OPP_Ex3/wiki/MyGameGUI-class](MyGameGUI class)
 
