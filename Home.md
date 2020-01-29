@@ -24,3 +24,6 @@ _This project includes the classes below:_
 
 ### Contains a logical class that at this class all the algorithms that used at the GUI game CLASS:
 * [GameLogicaly class](https://github.com/Tzion-ben/OPP_Ex3/wiki/GameLogicaly-class)
+
+### Contains a creater of the ALL GAME
+* [loginTOgameManager Class](https://github.com/Tzion-ben/OPP_Ex3/wiki/loginTOgameManager-Class)
